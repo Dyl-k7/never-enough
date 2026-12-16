@@ -1,0 +1,16 @@
+/* Page background and game positioning */
+
+body {
+    margin: 0;
+    background-color: #101014;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+canvas {
+    display: block;
+    border: 1px solid #35353d;
+}
